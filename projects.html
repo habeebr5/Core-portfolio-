@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Habeeb Rahman N's project portfolio — architectural production designs, enterprise applications, and open-source tools." />
+  <meta name="author" content="Habeeb Rahman N" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2563eb" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://habeebrahman.dev/projects" />
+  <meta property="og:title" content="Projects — Habeeb Rahman N" />
+  <meta property="og:description" content="Case studies in design systems, SaaS products, and open-source tools." />
+  <link rel="canonical" href="https://habeebrahman.dev/projects" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232563eb'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>HR</text></svg>" />
+  <title>Projects — Habeeb Rahman N</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Habeeb Rahman N — home">
+        <span class="logo-mark" aria-hidden="true">HR</span>
+        <span class="logo-name">Habeeb Rahman N</span>
+      </a>
+      <nav id="site-nav" aria-label="Primary navigation">
+        <ul id="nav-menu" class="nav-list">
+          <li><a href="index.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link nav-link--active" aria-current="page">Projects</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><a href="#" class="nav-link nav-cta" aria-label="Download résumé PDF">Résumé <span aria-hidden="true">↓</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="page-heading">
+      <div class="container">
+        <h1 id="page-heading" class="hero-name"><span class="shimmer-text">Projects</span></h1>
+        <p class="page-desc">A filtered blueprint of systems architected across product platforms and open-source infrastructure.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="projects-list-heading">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter projects by technical ecosystem">
+          <button class="filter-btn" aria-pressed="true" data-filter="all">All Ecosystems</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="product">Product Architecture</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="design-system">Core Systems</button>
+        </div>
+
+        <h2 id="projects-list-heading" class="sr-only">All production implementations</h2>
+
+        <div class="project-grid" aria-live="polite">
+          <article class="project-card" aria-labelledby="mosaic-title">
+            <header>
+              <h3 id="mosaic-title" class="job-title">Mosaic — Unified Design System</h3>
+            </header>
+            <p class="job-meta">React · TypeScript · Storybook</p>
+            <p>Architected full-scale component pipeline reducing engineering drift across distributed modules. Achieved 100% continuous integration conformance utilizing automated compliance rules.</p>
+          </article>
+
+          <article class="project-card" aria-labelledby="shelf-title">
+            <header>
+              <h3 id="shelf-title" class="job-title">Shelf — Real-time Ledger Data Pipeline</h3>
+            </header>
+            <p class="job-meta">Next.js · Prisma · PostgreSQL</p>
+            <p>Engineered multi-tenant storage schema optimized for zero-cumulative structural metrics. Enforced strict programmatic contrast rules across individual interactive assets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark" aria-hidden="true">HR</span>
+        <p class="footer-tagline">Building for the open web.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p><small>&copy; 2026 Habeeb Rahman N. All semantic structures validated to spec.</small></p>
+    </div>
+  </footer>
+</body>
+</html>

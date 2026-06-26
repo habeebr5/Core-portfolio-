@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in touch with Habeeb Rahman N for project engagements, architecture consulting, or engineering collaboration." />
+  <meta name="author" content="Habeeb Rahman N" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2563eb" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://habeebrahman.dev/contact" />
+  <meta property="og:title" content="Contact — Habeeb Rahman N" />
+  <link rel="canonical" href="https://habeebrahman.dev/contact" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232563eb'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>HR</text></svg>" />
+  <title>Contact — Habeeb Rahman N</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Habeeb Rahman N — home">
+        <span class="logo-mark" aria-hidden="true">HR</span>
+        <span class="logo-name">Habeeb Rahman N</span>
+      </a>
+      <nav id="site-nav" aria-label="Primary navigation">
+        <ul id="nav-menu" class="nav-list">
+          <li><a href="index.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="contact.html" class="nav-link nav-link--active" aria-current="page">Contact</a></li>
+          <li><a href="#" class="nav-link nav-cta" aria-label="Download résumé PDF">Résumé <span aria-hidden="true">↓</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="form-heading">
+      <div class="container" style="max-width: 680px;">
+        <h1 id="form-heading" class="hero-name"><span class="shimmer-text">Let's Connect</span></h1>
+        <p class="hero-desc">Initiate communication channels regarding high-performance web products, architectural audits, or general full-stack inquiries.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;" aria-label="Inquiry submission area">
+      <div class="container" style="max-width: 680px;">
+        <form action="#" method="POST" class="skill-group" style="padding: 3rem;">
+          <div class="form-group">
+            <label for="contact-name" class="form-label">Name <span style="color:var(--primary-light)">*</span></label>
+            <input type="text" id="contact-name" name="name" class="form-control" autocomplete="name" required aria-required="true" />
+          </div>
+
+          <div class="form-group">
+            <label for="contact-email" class="form-label">Email Address <span style="color:var(--primary-light)">*</span></label>
+            <input type="email" id="contact-email" name="email" class="form-control" autocomplete="email" required aria-required="true" aria-describedby="email-hint" />
+            <span id="email-hint" class="sr-only">Please use a valid internet message format address, like name@domain.com</span>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message" class="form-label">Project Scope Details <span style="color:var(--primary-light)">*</span></label>
+            <textarea id="contact-message" name="message" class="form-control" rows="6" required aria-required="true"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; margin-top: 1.5rem;">Transmit Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner" style="max-width: 680px; justify-content: center;">
+      <p class="footer-tagline">Secure architectural pipelines &copy; 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
